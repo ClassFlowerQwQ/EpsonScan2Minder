@@ -1,0 +1,69 @@
+{
+  "watch_dir": "C:\\Users\\iroya\\Documents",
+  "wav_path": "D:\\资源库\\音乐\\音效\\maimaiDX\\Mai2Cue_acb\\Mai2Cue [16].wav",
+  "exts": [
+    ".jpg",
+    ".jpeg",
+    ".png",
+    ".pdf",
+    ".tif",
+    ".tiff",
+    ".bmp"
+  ],
+  "settle_ms": 1200,
+  "min_size": 1024,
+  "poll_ms": 80,
+  "flash_ms": 320,
+  "auto_mute_min": 0,
+  "all_screens": true,
+  "autostart": false,
+  "hotkey": true,
+  "mode": "window",
+  "win_event_hook": true,
+  "window_poll_ms": 80,
+  "min_scan_ms": 250,
+  "finish_hold_ms": 400,
+  "start_cooldown_ms": 1200,
+  "target_exes": [
+    "es2launcher",
+    "epsonscan2",
+    "epson scan 2",
+    "escndv",
+    "eeventmanager"
+  ],
+  "main_title_keywords": [
+    "epson scan 2"
+  ],
+  "progress_titles": [
+    "进程",
+    "progress",
+    "scanning",
+    "正在扫描",
+    "扫描中",
+    "読み取り",
+    "処理中"
+  ],
+  "progress_texts": [
+    "正在扫描",
+    "scanning",
+    "扫描中",
+    "読み取り"
+  ],
+  "epson_keywords": [
+    "escndv",
+    "epsonscan2",
+    "epson scan 2",
+    "escan2",
+    "eeventmanager",
+    "epson"
+  ],
+  "progress_keywords": [
+    "scanning",
+    "progress",
+    "正在扫描",
+    "扫描中",
+    "读取中",
+    "読取",
+    "読み取り"
+  ]
+}

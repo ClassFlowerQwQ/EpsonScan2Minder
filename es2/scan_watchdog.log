@@ -1,0 +1,96 @@
+2026-11-15 00:00:47  全局热键注册失败（可能被占用）
+2026-11-15 00:00:47  启动完成: 目录=C:\Users\iroya\Documents 声音=C:\Users\iroya\WorkBuddy\es2\alarm.wav
+2026-11-15 00:00:55  消音: 测试前复位
+2026-11-15 00:00:55  报警音文件不存在: C:\Users\iroya\WorkBuddy\es2\alarm.wav
+2026-11-15 00:01:03  消音: 横幅消音按钮
+2026-11-15 00:01:32  扫描目录改为: C:\Users\YashimaSou\Desktop
+2026-11-15 00:02:18  扫描完成: C:\Users\YashimaSou\Desktop\img20261115_00021703.png
+2026-11-15 00:02:18  报警音文件不存在: C:\Users\iroya\WorkBuddy\es2\alarm.wav
+2026-11-15 00:02:31  消音: 横幅消音按钮
+2026-11-15 00:03:09  扫描完成: C:\Users\YashimaSou\Desktop\img20261115_00030859.png
+2026-11-15 00:03:09  报警音文件不存在: C:\Users\iroya\WorkBuddy\es2\alarm.wav
+2026-11-15 00:03:26  消音: 横幅消音按钮
+2026-11-15 00:04:41  报警音改为: D:\资源库\音乐\音效\maimaiDX\Mai2Cue_acb\Mai2Cue [16].wav
+2026-11-15 00:04:52  扫描完成: C:\Users\YashimaSou\Desktop\img20261115_00045168.png
+2026-11-15 00:04:52  报警开始循环播放: D:\资源库\音乐\音效\maimaiDX\Mai2Cue_acb\Mai2Cue [16].wav
+2026-11-15 00:05:09  消音: 横幅消音按钮
+2026-11-15 00:05:09  报警停止
+2026-11-15 00:05:16  消音: 横幅/托盘按钮
+2026-11-15 00:05:18  消音: 退出
+2026-11-15 00:05:18  程序退出
+2026-11-15 00:31:21  全局热键注册失败（可能被占用）
+2026-11-15 00:31:21  启动完成: 目录=C:\Users\iroya\Documents 声音=C:\Users\iroya\WorkBuddy\es2\alarm.wav
+2026-11-15 00:31:21  窗口状态: scanning=False en=None progress=[] reason=未找到主窗口
+2026-11-15 00:31:24  消音: 退出
+2026-11-15 00:31:24  程序退出
+2026-11-15 00:31:26  全局热键注册失败（可能被占用）
+2026-11-15 00:31:26  启动完成: 目录=C:\Users\iroya\Documents 声音=C:\Users\iroya\WorkBuddy\es2\alarm.wav
+2026-11-15 00:31:26  窗口状态: scanning=False en=None progress=[] reason=未找到主窗口
+2026-11-15 00:31:42  报警音改为: D:\资源库\音乐\音效\maimaiDX\Mai2Cue_acb\Mai2Cue [16].wav
+2026-11-15 00:31:47  已识别 Epson Scan 2 主窗口: hwnd=0x5914AC pid=82664 exe=es2launcher.exe cls='#32770' title='Epson Scan 2'
+2026-11-15 00:31:47  窗口状态: scanning=False en=True progress=[] reason=空闲
+2026-11-15 00:31:47  窗口状态: scanning=False en=None progress=[] reason=主窗口消失
+2026-11-15 00:31:47  窗口状态: scanning=False en=None progress=[] reason=未找到主窗口
+2026-11-15 00:31:48  已识别 Epson Scan 2 主窗口: hwnd=0x213348 pid=82664 exe=es2launcher.exe cls='#32770' title='Epson Scan 2'
+2026-11-15 00:31:48  窗口状态: scanning=False en=True progress=[] reason=空闲
+2026-11-15 00:31:50  窗口状态: scanning=True en=False progress=[] reason=主窗口被模态禁用
+2026-11-15 00:31:50  窗口状态: scanning=True en=False progress=[(1979156, '进程', '进度条 msctls_progress32')] reason=主窗口被禁用 + 进度框 '进程'
+2026-11-15 00:31:50  扫描开始: 主窗口被禁用 + 进度框 '进程'
+2026-11-15 00:31:58  窗口状态: scanning=False en=True progress=[] reason=空闲
+2026-11-15 00:31:59  扫描结束: 进度窗口关闭 / 主窗口恢复
+2026-11-15 00:31:59  扫描完成: Epson Scan 2 扫描结束
+2026-11-15 00:31:59  报警开始循环播放: D:\资源库\音乐\音效\maimaiDX\Mai2Cue_acb\Mai2Cue [16].wav
+2026-11-15 00:32:04  窗口状态: scanning=True en=False progress=[] reason=主窗口被模态禁用
+2026-11-15 00:32:04  窗口状态: scanning=True en=False progress=[(9508622, '进程', '进度条 msctls_progress32')] reason=主窗口被禁用 + 进度框 '进程'
+2026-11-15 00:32:04  消音: 检测到再次按下扫描
+2026-11-15 00:32:04  报警停止
+2026-11-15 00:32:05  窗口状态: scanning=False en=True progress=[] reason=空闲
+2026-11-15 00:32:06  扫描结束: 进度窗口关闭 / 主窗口恢复
+2026-11-15 00:32:06  扫描完成: Epson Scan 2 扫描结束
+2026-11-15 00:32:06  报警开始循环播放: D:\资源库\音乐\音效\maimaiDX\Mai2Cue_acb\Mai2Cue [16].wav
+2026-11-15 00:32:08  消音: 横幅消音按钮
+2026-11-15 00:32:08  报警停止
+2026-11-15 00:32:09  窗口状态: scanning=False en=None progress=[] reason=主窗口消失
+2026-11-15 00:32:09  窗口状态: scanning=False en=None progress=[] reason=未找到主窗口
+2026-11-29 22:27:56  全局热键注册失败（可能被占用）
+2026-11-29 22:27:56  启动完成: 目录=C:\Users\iroya\Documents 声音=D:\资源库\音乐\音效\maimaiDX\Mai2Cue_acb\Mai2Cue [16].wav
+2026-11-29 22:27:56  窗口状态: scanning=False en=None progress=[] reason=未找到主窗口
+2026-11-29 22:28:23  已识别 Epson Scan 2 主窗口: hwnd=0x6015BC pid=102444 exe=es2launcher.exe cls='#32770' title='Epson Scan 2'
+2026-11-29 22:28:23  窗口状态: scanning=False en=True progress=[] reason=空闲
+2026-11-29 22:28:23  窗口状态: scanning=False en=None progress=[] reason=主窗口消失
+2026-11-29 22:28:23  窗口状态: scanning=False en=None progress=[] reason=未找到主窗口
+2026-11-29 22:28:24  已识别 Epson Scan 2 主窗口: hwnd=0xB51472 pid=102444 exe=es2launcher.exe cls='#32770' title='Epson Scan 2'
+2026-11-29 22:28:24  窗口状态: scanning=False en=True progress=[] reason=空闲
+2026-11-29 22:28:28  已识别 Epson Scan 2 主窗口: hwnd=0xB51472 pid=102444 exe=es2launcher.exe cls='#32770' title='Epson Scan 2'
+2026-11-29 22:28:44  窗口状态: scanning=True en=False progress=[] reason=主窗口被模态禁用
+2026-11-29 22:28:44  窗口状态: scanning=True en=False progress=[(12062508, '进程', '进度条 msctls_progress32')] reason=主窗口被禁用 + 进度框 '进程'
+2026-11-29 22:28:44  扫描开始: 主窗口被禁用 + 进度框 '进程'
+2026-11-29 22:30:35  窗口状态: scanning=False en=True progress=[] reason=空闲
+2026-11-29 22:30:36  扫描结束: 进度窗口关闭 / 主窗口恢复
+2026-11-29 22:30:36  扫描完成: Epson Scan 2 扫描结束
+2026-11-29 22:30:36  报警开始循环播放: D:\资源库\音乐\音效\maimaiDX\Mai2Cue_acb\Mai2Cue [16].wav
+2026-11-29 22:30:39  消音: 横幅消音按钮
+2026-11-29 22:30:39  报警停止
+2026-11-29 23:17:20  窗口状态: scanning=True en=False progress=[] reason=主窗口被模态禁用
+2026-11-29 23:17:20  窗口状态: scanning=True en=False progress=[(14291170, '进程', '进度条 msctls_progress32')] reason=主窗口被禁用 + 进度框 '进程'
+2026-11-29 23:17:20  扫描开始: 主窗口被禁用 + 进度框 '进程'
+2026-11-29 23:19:14  窗口状态: scanning=False en=True progress=[] reason=空闲
+2026-11-29 23:19:15  扫描结束: 进度窗口关闭 / 主窗口恢复
+2026-11-29 23:19:15  扫描完成: Epson Scan 2 扫描结束
+2026-11-29 23:19:15  报警开始循环播放: D:\资源库\音乐\音效\maimaiDX\Mai2Cue_acb\Mai2Cue [16].wav
+2026-11-29 23:19:17  消音: 横幅消音按钮
+2026-11-29 23:19:17  报警停止
+2026-11-29 23:19:29  窗口状态: scanning=True en=False progress=[] reason=主窗口被模态禁用
+2026-11-29 23:19:29  窗口状态: scanning=True en=False progress=[(5707880, '进程', '进度条 msctls_progress32')] reason=主窗口被禁用 + 进度框 '进程'
+2026-11-29 23:19:29  扫描开始: 主窗口被禁用 + 进度框 '进程'
+2026-11-29 23:21:21  窗口状态: scanning=False en=True progress=[] reason=空闲
+2026-11-29 23:21:22  扫描结束: 进度窗口关闭 / 主窗口恢复
+2026-11-29 23:21:22  扫描完成: Epson Scan 2 扫描结束
+2026-11-29 23:21:22  报警开始循环播放: D:\资源库\音乐\音效\maimaiDX\Mai2Cue_acb\Mai2Cue [16].wav
+2026-11-29 23:21:24  消音: 横幅消音按钮
+2026-11-29 23:21:24  报警停止
+2026-12-14 00:19:04  全局热键注册失败（可能被占用）
+2026-12-14 00:19:04  启动完成: 目录=C:\Users\iroya\Documents 声音=D:\资源库\音乐\音效\maimaiDX\Mai2Cue_acb\Mai2Cue [16].wav
+2026-12-14 00:19:04  已识别 Epson Scan 2 主窗口: hwnd=0x19162A pid=200964 exe=es2launcher.exe cls='#32770' title='Epson Scan 2'
+2026-12-14 00:19:04  窗口状态: scanning=True en=False progress=[(5247980, '进程', '进度条 msctls_progress32')] reason=主窗口被禁用 + 进度框 '进程'
+2026-12-14 00:19:04  窗口状态: scanning=False en=True progress=[] reason=空闲
